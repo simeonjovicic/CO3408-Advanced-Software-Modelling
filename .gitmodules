@@ -1,0 +1,3 @@
+[submodule "labs/week-04/Simple-Java-Calculator"]
+	path = labs/week-04/Simple-Java-Calculator
+	url = https://github.com/simeonjovicic/Simple-Java-Calculator.git
