@@ -1,3 +1,6 @@
 [submodule "labs/week-04/Simple-Java-Calculator"]
 	path = labs/week-04/Simple-Java-Calculator
 	url = https://github.com/simeonjovicic/Simple-Java-Calculator.git
+[submodule "labs/week-05/hello-greenfield"]
+	path = labs/week-05/hello-greenfield
+	url = https://github.com/simeonjovicic/hello-greenfield.git
