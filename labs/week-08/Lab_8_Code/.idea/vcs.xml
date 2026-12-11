@@ -2,5 +2,7 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$/../../.." vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../week-04/Simple-Java-Calculator" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../week-05/hello-greenfield" vcs="Git" />
   </component>
 </project>
